@@ -84,11 +84,7 @@ MLOps & Applied AI     █████░░░░░  Learning through practica
 
 ## GitHub Activity
 
-<div align="center">
-  <img src="./github-metrics.svg" width="92%" alt="Maaz Ghufran's GitHub metrics">
-  <br>
-  <img src="https://raw.githubusercontent.com/maazsheikh039/maazsheikh039/output/github-snake.svg" alt="GitHub contribution snake">
-</div>
+\<div align=-metrics.svg">     \<source media="(prefers-color-scheme"center">   \<picture>     \<source media="(prefers-color-scheme: dark)" srcset="./github: light)" srcset="./github-metrics.svg">     \<img src="./github-metrics.svg" width="100%" alt="Maaz Ghufran's GitHub activity, programming languages, and coding habits">   \</picture>   \<br>   \<img src="[https://raw.githubusercontent.com/maazsheikh039/maazsheikh039/output/github-snake.svg](https://raw.githubusercontent.com/maazsheikh039/maazsheikh039/output/github-snake.svg)" width="100%" alt="GitHub contribution activity"> \</div>
 
 ---
 
