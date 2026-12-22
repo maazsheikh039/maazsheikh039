@@ -87,7 +87,7 @@ MLOps & Applied AI     █████░░░░░  Learning through practica
 <div align="center">
   <img
     src="./github-metrics.svg"
-    width="100%"
+    width="70%"
     alt="Maaz Ghufran's GitHub activity, programming languages, and coding habits"
   >
   <br>
